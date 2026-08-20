@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Formulário</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <form name = "form1" method = "post" action= "grava.jsp">
+        <fieldset>
+            <legend>CADASTRO</legend>
+        <label for="txtnome">Nome:</label>
+        <input type="text" maxlength="15" name ="txtnome" id="txtnome">
+    
+        
+        <br/>
+        <label for="txtsenha">Senha:</label>
+        <input type="password" name ="txtsenha" id="txtsenha">
+
+        <br/>
+
+        <label for="txtnumero">Numeros:</label>
+        <input type="number" name ="txtnumero" id="txtnumero">
+
+        <br/>
+        mensagem: <br/>
+        <textarea cols="40" rows="6" name="mensagem"></textarea>
+
+        <br/>
+        Estado:
+        <select name="estado">
+            <option value="SP">São Paulo</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="SC">Santa Catarina</option>
+
+            <br/>
+            Pagamento:
+            <input type="radio" name="pgto" value="1">à vista
+            <input type="radio" name="pgto" value="3">em 3x
+            <input type="radio" name="pgto" value="6">em 6x
+            
+            <br/>
+            
+            Produtos:
+            <input type="checkbox" name="prdt1" value="1">Caneta
+            <input type="checkbox" name="prdt2" value="2">lapís
+            <input type="checkbox" name="prdt3" value="3">Papel
+
+            <br/>
+            
+        Data:
+        <input type="date" name="data1">
+        Data:
+        <input type="datetime-local" name="data2">
+        Hora:
+        Data:
+        <input type="time" name="hora">
+       
+        <br/>
+
+        <button type="submit">Gravar</button>
+        <button type="reset">Limpar</button>
+        </select>
+    </fieldset>
+     </form>
+   </body>
+</html>
