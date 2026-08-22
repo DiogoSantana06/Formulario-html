@@ -8,5 +8,6 @@ body{
 }
 /* Conteiner counter alguma informação*/
 .card-formulario{
-
+border: 2px;
+border-color: 1px solid white;
 }
