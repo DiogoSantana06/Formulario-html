@@ -1,13 +1,92 @@
-/* Configurações da página*/
+/* Configuração da página */
 body{
-    font-family: Arial; sans-serif ;
-    background-color: rgb(252, 252, 252);
-    color:lightslategray ;
-    margin: 40px ;
-    
+    font-family: Arial, sans-serif ;
+    background-color: #f0f2f5 ;
+    color: #333333 ;
+    margin: 40px;
 }
-/* Conteiner counter alguma informação*/
+/* Container do formulário */
 .card-formulario{
-border: 2px;
-border-color: 1px solid white;
+    border: 1px solid #cccccc;
+    width: 450px;
+    background-color: #ffffff;
+    padding: 25px;
+    margin: 0 auto ; /* Centraliza o bloco na tela*/
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Título do formulário */
+.titulo-form {
+    color: #1a5276 ;
+    text-align: center;
+    margin-top: 0 ;
+    margin-bottom: 20px;
+}
+/* Agrupamento de cada campo para dar espaçamento*/
+.campo{
+    margin-bottom: 15px;
+}
+label{
+    font-size: 15px;
+    color: #444444;
+    font-weight: bold;
+}.rotulo-bloco{
+    /* Rótulos que devem ficar em cima do campo*/    
+    display: 	block;
+    margin-bottom: 5px ;
+}
+.input-texto, select, textarea{
+    width: 100%;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+    padding: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+
+}
+/*Destaque ao clicar no campo*/
+.input-texto:focus, select:focus, textarea:focus{
+    border: 2px solid #646363;
+    outline: none;
+}
+.grupo-opcoes{
+    background-color: #ebebeb;
+    padding:10px;
+    border: 1 px solid #c2c2c2;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+.opcao-inline{
+    margin-right: 15px;
+    font-weight: normal;
+    cursor: pointer;
+}
+.area-botoes{
+    text-align: right;
+    margin-top: 20px;
+}
+.btn{
+    padding: 10px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+#btn-enviar{
+    background-color: midnightblue;
+    color:white;
+}
+#btn-enviar:hover{
+    background-color: rgb(15, 15, 66);
+  
+}
+#btn-limpar{
+    background-color: rosybrown;
+    color:white;
+}
+#btn-limpar:hover{
+    background-color: rgb(163, 122, 122);
+  
 }
